@@ -1,7 +1,7 @@
 {
     "@graph": [
         {
-            "@id": "_:c8d240ab-4c35-48ca-a8f6-ea1f20859d2d",
+            "@id": "_:420b1c68-3546-4b5b-b3cc-554170a0c10c",
             "spdx:isWayBackLink": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
@@ -15,7 +15,7 @@
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
             "spdx:url": "https://www.gnu.org/licenses/gpl-faq.html#FontException",
-            "spdx:timestamp": "2026-11-25T23:38:06Z",
+            "spdx:timestamp": "2026-12-27T19:23:46Z",
             "spdx:order": {
                 "@value": "0",
                 "@type": "http://www.w3.org/2001/XMLSchema#int"
@@ -26,6 +26,9 @@
         {
             "@id": "http://spdx.org/licenses/GPL-2.0-with-font-exception",
             "@type": "spdx:ListedLicense",
+            "spdx:crossRef": {
+                "@id": "_:420b1c68-3546-4b5b-b3cc-554170a0c10c"
+            },
             "spdx:deprecatedVersion": "2.0rc2",
             "spdx:standardLicenseTemplate": "insert GPL v2 license text here\n\nFont Exception\n\nAs a special exception, if you create a document which uses this font, and embed this font or unaltered portions of this font into the document, this font does not by itself cause the resulting document to be covered by the GNU General Public License. This exception does not however invalidate any other reasons why the document might be covered by the GNU General Public License. If you modify this font, you may extend this exception to your version of the font, but you are not obligated to do so. If you do not wish to do so, delete this exception statement from your version.\n\n",
             "spdx:isDeprecatedLicenseId": {
@@ -40,10 +43,7 @@
             },
             "rdfs:seeAlso": "https://www.gnu.org/licenses/gpl-faq.html#FontException",
             "spdx:name": "GNU General Public License v2.0 w/Font exception",
-            "rdfs:comment": "DEPRECATED: Use license expression including main license, \"WITH\" operator, and identifier: Font-exception-2.0",
-            "spdx:crossRef": {
-                "@id": "_:c8d240ab-4c35-48ca-a8f6-ea1f20859d2d"
-            }
+            "rdfs:comment": "DEPRECATED: Use license expression including main license, \"WITH\" operator, and identifier: Font-exception-2.0"
         }
     ],
     "@context": {

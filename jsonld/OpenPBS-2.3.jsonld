@@ -1,16 +1,39 @@
 {
     "@graph": [
         {
+            "@id": "_:eb15a9cc-3c72-4a3d-b133-4e46fe8dacdf",
+            "spdx:isWayBackLink": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isValid": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isLive": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:url": "https://www.mcs.anl.gov/research/projects/openpbs/PBS_License.txt",
+            "spdx:timestamp": "2026-12-27T19:29:24Z",
+            "spdx:order": {
+                "@value": "1",
+                "@type": "http://www.w3.org/2001/XMLSchema#int"
+            },
+            "spdx:match": "N/A",
+            "@type": "spdx:CrossRef"
+        },
+        {
             "@id": "http://spdx.org/licenses/OpenPBS-2.3",
+            "spdx:name": "OpenPBS v2.3 Software License",
             "spdx:crossRef": [
                 {
-                    "@id": "_:22de10e2-e91f-4e09-ae56-b25e330088c2"
+                    "@id": "_:eb15a9cc-3c72-4a3d-b133-4e46fe8dacdf"
                 },
                 {
-                    "@id": "_:b0ad5be6-1aed-4152-8357-670b478d0f18"
+                    "@id": "_:903d23b0-b2b3-476e-b1f6-55e51342b8d7"
                 }
             ],
-            "spdx:name": "OpenPBS v2.3 Software License",
             "@type": "spdx:ListedLicense",
             "spdx:isDeprecatedLicenseId": {
                 "@value": "false",
@@ -29,7 +52,7 @@
             }
         },
         {
-            "@id": "_:22de10e2-e91f-4e09-ae56-b25e330088c2",
+            "@id": "_:903d23b0-b2b3-476e-b1f6-55e51342b8d7",
             "spdx:isWayBackLink": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
@@ -43,35 +66,12 @@
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
             "spdx:url": "https://github.com/adaptivecomputing/torque/blob/master/PBS_License.txt",
-            "spdx:timestamp": "2026-11-25T23:38:07Z",
+            "spdx:timestamp": "2026-12-27T19:29:23Z",
             "spdx:order": {
                 "@value": "0",
                 "@type": "http://www.w3.org/2001/XMLSchema#int"
             },
             "spdx:match": "false",
-            "@type": "spdx:CrossRef"
-        },
-        {
-            "@id": "_:b0ad5be6-1aed-4152-8357-670b478d0f18",
-            "spdx:isWayBackLink": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isValid": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isLive": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:url": "https://www.mcs.anl.gov/research/projects/openpbs/PBS_License.txt",
-            "spdx:timestamp": "2026-11-25T23:38:06Z",
-            "spdx:order": {
-                "@value": "1",
-                "@type": "http://www.w3.org/2001/XMLSchema#int"
-            },
-            "spdx:match": "N/A",
             "@type": "spdx:CrossRef"
         }
     ],

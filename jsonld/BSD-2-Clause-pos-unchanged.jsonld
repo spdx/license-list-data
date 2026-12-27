@@ -1,27 +1,50 @@
 {
     "@graph": [
         {
+            "@id": "_:74c0d445-ea22-4848-8e7c-b1827f312783",
+            "spdx:isWayBackLink": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isValid": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isLive": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:url": "https://github.com/freebsd/pkg/blob/main/src/add.c",
+            "spdx:timestamp": "2026-12-27T19:29:23Z",
+            "spdx:order": {
+                "@value": "3",
+                "@type": "http://www.w3.org/2001/XMLSchema#int"
+            },
+            "spdx:match": "false",
+            "@type": "spdx:CrossRef"
+        },
+        {
             "@id": "http://spdx.org/licenses/BSD-2-Clause-pos-unchanged",
-            "spdx:crossRef": [
-                {
-                    "@id": "_:7fd3f2e1-8b5a-47e7-9056-1f557ade0fa4"
-                },
-                {
-                    "@id": "_:4a8ff447-336a-42be-b4f4-bde99bd51f66"
-                },
-                {
-                    "@id": "_:d46992ca-c043-4ed0-a349-a6f86b989371"
-                },
-                {
-                    "@id": "_:10cdb1d5-ee1a-4117-ab76-49d41499f364"
-                }
-            ],
             "@type": "spdx:ListedLicense",
             "rdfs:seeAlso": [
                 "https://github.com/freebsd/pkg/blob/main/src/add.c",
                 "https://scancode-licensedb.aboutcode.org/bsd-unchanged",
                 "https://github.com/libarchive/libarchive/blob/master/libarchive_fe/line_reader.c",
                 "https://cgit.freebsd.org/src/tree/usr.bin/sockstat/sockstat.c"
+            ],
+            "spdx:crossRef": [
+                {
+                    "@id": "_:7c3aa25d-d671-4abc-842c-acdc6a1f4bd6"
+                },
+                {
+                    "@id": "_:74c0d445-ea22-4848-8e7c-b1827f312783"
+                },
+                {
+                    "@id": "_:4631c1f2-393b-4501-9109-f4c22fff1f9e"
+                },
+                {
+                    "@id": "_:33155c06-5440-4d89-9959-605df43dc9a1"
+                }
             ],
             "rdfs:comment": "This is the same as BSD-2-Clause, but adds a requirement that the notice remain in the same position unchanged.",
             "spdx:isOsiApproved": {
@@ -38,30 +61,7 @@
             }
         },
         {
-            "@id": "_:7fd3f2e1-8b5a-47e7-9056-1f557ade0fa4",
-            "spdx:isWayBackLink": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isValid": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isLive": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:url": "https://scancode-licensedb.aboutcode.org/bsd-unchanged",
-            "spdx:timestamp": "2026-11-25T23:40:45Z",
-            "spdx:order": {
-                "@value": "0",
-                "@type": "http://www.w3.org/2001/XMLSchema#int"
-            },
-            "spdx:match": "false",
-            "@type": "spdx:CrossRef"
-        },
-        {
-            "@id": "_:4a8ff447-336a-42be-b4f4-bde99bd51f66",
+            "@id": "_:7c3aa25d-d671-4abc-842c-acdc6a1f4bd6",
             "spdx:isWayBackLink": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
@@ -75,7 +75,7 @@
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
             "spdx:url": "https://github.com/libarchive/libarchive/blob/master/libarchive_fe/line_reader.c",
-            "spdx:timestamp": "2026-11-25T23:40:46Z",
+            "spdx:timestamp": "2026-12-27T19:29:22Z",
             "spdx:order": {
                 "@value": "2",
                 "@type": "http://www.w3.org/2001/XMLSchema#int"
@@ -84,7 +84,30 @@
             "@type": "spdx:CrossRef"
         },
         {
-            "@id": "_:d46992ca-c043-4ed0-a349-a6f86b989371",
+            "@id": "_:4631c1f2-393b-4501-9109-f4c22fff1f9e",
+            "spdx:isWayBackLink": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isValid": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isLive": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:url": "https://scancode-licensedb.aboutcode.org/bsd-unchanged",
+            "spdx:timestamp": "2026-12-27T19:29:23Z",
+            "spdx:order": {
+                "@value": "0",
+                "@type": "http://www.w3.org/2001/XMLSchema#int"
+            },
+            "spdx:match": "false",
+            "@type": "spdx:CrossRef"
+        },
+        {
+            "@id": "_:33155c06-5440-4d89-9959-605df43dc9a1",
             "spdx:isWayBackLink": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
@@ -98,35 +121,12 @@
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
             "spdx:url": "https://cgit.freebsd.org/src/tree/usr.bin/sockstat/sockstat.c",
-            "spdx:timestamp": "2026-11-25T23:40:45Z",
+            "spdx:timestamp": "2026-12-27T19:29:22Z",
             "spdx:order": {
                 "@value": "1",
                 "@type": "http://www.w3.org/2001/XMLSchema#int"
             },
             "spdx:match": "true",
-            "@type": "spdx:CrossRef"
-        },
-        {
-            "@id": "_:10cdb1d5-ee1a-4117-ab76-49d41499f364",
-            "spdx:isWayBackLink": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isValid": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isLive": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:url": "https://github.com/freebsd/pkg/blob/main/src/add.c",
-            "spdx:timestamp": "2026-11-25T23:40:46Z",
-            "spdx:order": {
-                "@value": "3",
-                "@type": "http://www.w3.org/2001/XMLSchema#int"
-            },
-            "spdx:match": "false",
             "@type": "spdx:CrossRef"
         }
     ],

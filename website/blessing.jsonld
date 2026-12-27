@@ -1,30 +1,7 @@
 {
     "@graph": [
         {
-            "@id": "_:0ffbbdf1-df88-49e6-88a4-3d54d225e04e",
-            "spdx:isWayBackLink": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isValid": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isLive": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:url": "https://sqlite.org/src/artifact/df5091916dbb40e6",
-            "spdx:timestamp": "2026-11-25T23:40:14Z",
-            "spdx:order": {
-                "@value": "1",
-                "@type": "http://www.w3.org/2001/XMLSchema#int"
-            },
-            "spdx:match": "true",
-            "@type": "spdx:CrossRef"
-        },
-        {
-            "@id": "_:2fae636d-1f0d-4d9b-a346-972ecab6f663",
+            "@id": "_:60ce724c-fd32-4c5a-9bf3-4211937ded58",
             "spdx:isWayBackLink": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
@@ -38,12 +15,35 @@
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
             "spdx:url": "https://www.sqlite.org/src/artifact/e33a4df7e32d742a?ln=4-9",
-            "spdx:timestamp": "2026-11-25T23:40:15Z",
+            "spdx:timestamp": "2026-12-27T19:24:55Z",
             "spdx:order": {
                 "@value": "0",
                 "@type": "http://www.w3.org/2001/XMLSchema#int"
             },
             "spdx:match": "false",
+            "@type": "spdx:CrossRef"
+        },
+        {
+            "@id": "_:591983c5-6c39-4b92-b473-d3aa83edb7f7",
+            "spdx:isWayBackLink": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isValid": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isLive": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:url": "https://sqlite.org/src/artifact/df5091916dbb40e6",
+            "spdx:timestamp": "2026-12-27T19:24:55Z",
+            "spdx:order": {
+                "@value": "1",
+                "@type": "http://www.w3.org/2001/XMLSchema#int"
+            },
+            "spdx:match": "true",
             "@type": "spdx:CrossRef"
         },
         {
@@ -58,21 +58,21 @@
                 "https://sqlite.org/src/artifact/df5091916dbb40e6"
             ],
             "@type": "spdx:ListedLicense",
+            "spdx:crossRef": [
+                {
+                    "@id": "_:60ce724c-fd32-4c5a-9bf3-4211937ded58"
+                },
+                {
+                    "@id": "_:591983c5-6c39-4b92-b473-d3aa83edb7f7"
+                }
+            ],
             "spdx:licenseText": "The author disclaims copyright to this source code. In place of a legal notice, here is a blessing:\n\nMay you do good and not evil.\nMay you find forgiveness for yourself and forgive others.\nMay you share freely, never taking more than you give.\n",
             "spdx:licenseTextHtml": "\n        <p>The author disclaims copyright to this source code. In place of a legal notice, here is a blessing:</p>\n\n<ul style=\"list-style:none\">\n            \n<li><p>May you do good and not evil.</p>\n</li>\n            \n<li><p>May you find forgiveness for yourself and forgive others.</p>\n</li>\n            \n<li><p>May you share freely, never taking more than you give.</p>\n</li>\n        \n</ul>\n    ",
             "spdx:name": "SQLite Blessing",
             "spdx:isDeprecatedLicenseId": {
                 "@value": "false",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:crossRef": [
-                {
-                    "@id": "_:0ffbbdf1-df88-49e6-88a4-3d54d225e04e"
-                },
-                {
-                    "@id": "_:2fae636d-1f0d-4d9b-a346-972ecab6f663"
-                }
-            ]
+            }
         }
     ],
     "@context": {
