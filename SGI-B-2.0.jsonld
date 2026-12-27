@@ -1,12 +1,32 @@
 {
     "@graph": [
         {
+            "@id": "_:fa54b97b-590e-4851-a74f-836de98618f0",
+            "spdx:isWayBackLink": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isValid": {
+                "@value": "true",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:isLive": {
+                "@value": "false",
+                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+            },
+            "spdx:url": "http://oss.sgi.com/projects/FreeB/SGIFreeSWLicB.2.0.pdf",
+            "spdx:timestamp": "2026-12-27T19:26:39Z",
+            "spdx:order": {
+                "@value": "0",
+                "@type": "http://www.w3.org/2001/XMLSchema#int"
+            },
+            "spdx:match": "N/A",
+            "@type": "spdx:CrossRef"
+        },
+        {
             "@id": "http://spdx.org/licenses/SGI-B-2.0",
             "@type": "spdx:ListedLicense",
             "rdfs:comment": "This license was released 18 Sept 2008",
-            "spdx:crossRef": {
-                "@id": "_:fdfb7ccd-24d6-4b9f-9af2-d5e3c3da3980"
-            },
             "rdfs:seeAlso": "http://oss.sgi.com/projects/FreeB/SGIFreeSWLicB.2.0.pdf",
             "spdx:isDeprecatedLicenseId": {
                 "@value": "false",
@@ -23,30 +43,10 @@
                 "@value": "true",
                 "@type": "http://www.w3.org/2001/XMLSchema#boolean"
             },
-            "spdx:name": "SGI Free Software License B v2.0"
-        },
-        {
-            "@id": "_:fdfb7ccd-24d6-4b9f-9af2-d5e3c3da3980",
-            "spdx:isWayBackLink": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isValid": {
-                "@value": "true",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:isLive": {
-                "@value": "false",
-                "@type": "http://www.w3.org/2001/XMLSchema#boolean"
-            },
-            "spdx:url": "http://oss.sgi.com/projects/FreeB/SGIFreeSWLicB.2.0.pdf",
-            "spdx:timestamp": "2026-11-25T23:36:00Z",
-            "spdx:order": {
-                "@value": "0",
-                "@type": "http://www.w3.org/2001/XMLSchema#int"
-            },
-            "spdx:match": "N/A",
-            "@type": "spdx:CrossRef"
+            "spdx:name": "SGI Free Software License B v2.0",
+            "spdx:crossRef": {
+                "@id": "_:fa54b97b-590e-4851-a74f-836de98618f0"
+            }
         }
     ],
     "@context": {
